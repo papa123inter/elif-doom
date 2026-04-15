@@ -1,5 +1,8 @@
-# DOOM style 3d (raycasting) game in Python (based on Wolfenstein 3d)
+# DOOM FOR ARCH LINUX
 
 Control: 'WASD' + mouse
 
-![doom](/sreenshots/0.jpg)
+First, install the system dependencies for Pygame:
+
+```bash
+sudo pacman -S python-pygame
